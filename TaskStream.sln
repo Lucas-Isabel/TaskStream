@@ -3,13 +3,15 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.13.35931.197
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "backend", "backend\backend.csproj", "{C4782718-15BC-48B2-9CEC-413A540B2801}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "backend", "backend\backend.csproj", "{C4782718-15BC-48B2-9CEC-413A540B2801}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskStream.Contract", "TaskStream.Contract\TaskStream.Contract.csproj", "{4768104F-9452-4A83-9604-7B81504DAA23}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskStream.Contract", "TaskStream.Contract\TaskStream.Contract.csproj", "{4768104F-9452-4A83-9604-7B81504DAA23}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskStream.Repository", "TaskStream.Repository\TaskStream.Repository.csproj", "{FA6CA9AC-1DA3-4050-ABE1-C7BDE1536607}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskStream.Repository", "TaskStream.Repository\TaskStream.Repository.csproj", "{FA6CA9AC-1DA3-4050-ABE1-C7BDE1536607}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskStream.Service", "TaskStream.Service\TaskStream.Service.csproj", "{91B25299-AFF1-4ACF-88A8-5036DFAE276A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TaskStream.Service", "TaskStream.Service\TaskStream.Service.csproj", "{91B25299-AFF1-4ACF-88A8-5036DFAE276A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskStream.Infrastructure", "TaskStream.Infrastructure\TaskStream.Infrastructure.csproj", "{3847902A-BDE3-4CDA-8C54-633380B8A5C6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{91B25299-AFF1-4ACF-88A8-5036DFAE276A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{91B25299-AFF1-4ACF-88A8-5036DFAE276A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{91B25299-AFF1-4ACF-88A8-5036DFAE276A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3847902A-BDE3-4CDA-8C54-633380B8A5C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3847902A-BDE3-4CDA-8C54-633380B8A5C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3847902A-BDE3-4CDA-8C54-633380B8A5C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3847902A-BDE3-4CDA-8C54-633380B8A5C6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

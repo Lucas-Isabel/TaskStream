@@ -1,19 +1,27 @@
+using Microsoft.EntityFrameworkCore;
 using TaskStream.Contract.Model.DTO;
 using TaskStream.Contract.Repository;
 using TaskStream.Contract.Service;
 using TaskStream.Contract.Service.RoomsServices;
+using TaskStream.Infrastructure;
 using TaskStream.Repository.RoomRepository;
 using TaskStream.Repository.SqliteDynamicRepository;
 using TaskStream.Service.ColumnDataServices;
 using TaskStream.Service.RoomsServices;
 using TaskStream.Service.TaskService;
+using TaskStream.Repository.ORMRepository;
 
 var builder = WebApplication.CreateBuilder(args);
 
-string dataName = builder.Configuration.GetConnectionString("SqLiteConnection");
-var path = Path.Combine(AppContext.BaseDirectory, dataName);
-string connectionString = $"Data Source={path}";
-var result = Setup.SetupDatabase(connectionString);
+//string dataName = builder.Configuration.GetConnectionString("SqLiteConnection");
+//var path = Path.Combine(AppContext.BaseDirectory, dataName);
+//string connectionString = $"Data Source={path}";
+//var result = Setup.SetupDatabase(connectionString);
+
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseNpgsql(connectionString));
+
 
 builder.Services.AddHttpContextAccessor();
 
@@ -25,7 +33,7 @@ builder.Services.AddScoped<IRepository<TaskDTO>>(sp =>
     if (string.IsNullOrWhiteSpace(roomName))
         throw new Exception("roomName não foi fornecido na URL.");
 
-    return new TaskSqLiteRepository(roomName);
+    return new TaskRepository(sp.GetRequiredService<AppDbContext>());
 });
 
 builder.Services.AddScoped<IService<TaskDTO>, TaskService>();

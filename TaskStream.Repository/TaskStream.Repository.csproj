@@ -13,6 +13,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\TaskStream.Contract\TaskStream.Contract.csproj" />
+    <ProjectReference Include="..\TaskStream.Infrastructure\TaskStream.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

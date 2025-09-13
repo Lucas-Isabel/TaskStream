@@ -11,12 +11,17 @@
   <ItemGroup>
     <PackageReference Include="Dapper" Version="2.1.66" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.9">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
     <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.0" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\TaskStream.Contract\TaskStream.Contract.csproj" />
+    <ProjectReference Include="..\TaskStream.Infrastructure\TaskStream.Infrastructure.csproj" />
     <ProjectReference Include="..\TaskStream.Repository\TaskStream.Repository.csproj" />
     <ProjectReference Include="..\TaskStream.Service\TaskStream.Service.csproj" />
   </ItemGroup>
