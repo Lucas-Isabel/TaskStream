@@ -8,6 +8,7 @@ namespace TaskStream.Infrastructure
     {
         public DbSet<TaskDTO> Tasks { get; set; }
         public DbSet<ColumnsDataDTO> Columns { get; set; }
+        public DbSet<UserDTO> Users { get; set; }
 
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
     }
